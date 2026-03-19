@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tableau de Bord</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="entete">
+    <h1>📊 Tableau de Bord des Demandes</h1>
+  </div>
+
+  <!-- Cartes statistiques -->
+  <div class="stats">
+    <div class="stat-box">
+      <span id="total">0</span>
+      <p>Total des demandes</p>
+    </div>
+    <div class="stat-box orange">
+      <span id="nb-attente">0</span>
+      <p>En attente</p>
+    </div>
+    <div class="stat-box vert">
+      <span id="nb-traite">0</span>
+      <p>Traitées</p>
+    </div>
+    <div class="stat-box bleu">
+      <span id="nb-cours">0</span>
+      <p>En cours</p>
+    </div>
+    <div class="stat-box rouge">
+      <span id="nb-rejete">0</span>
+      <p>Rejetées</p>
+    </div>
+  </div>
+
+  <!-- Graphique -->
+  <div class="carte-graphique">
+    <h2>Répartition des demandes</h2>
+    <div class="graphiques">
+      <div class="graphique-box">
+        <h3>Par statut</h3>
+        <canvas id="graphiqueStatut"></canvas>
+      </div>
+      <div class="graphique-box">
+        <h3>Par département</h3>
+        <canvas id="graphiqueDept"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tableau des demandes récentes -->
+  <div class="carte-tableau">
+    <h2>Demandes récentes</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Département</th>
+          <th>Date</th>
+          <th>Statut</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
